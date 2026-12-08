@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights and cached tensors, they are large and can be regenerated
+*.pt
+*.pth
+
+# Run outputs that are not needed in the repository
+results/logs/
+results/validation/
+results/figures_notebook/
+results/checkpoints/*
+!results/checkpoints/evaluation.json
+results/poster_tables/*
+!results/poster_tables/.gitkeep
+/evaluations/
+/figures/
+*.zip
+
+# Local settings
+.claude/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
